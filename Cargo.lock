@@ -2260,9 +2260,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.46"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "aws-lc-rs",
  "log",
@@ -2309,9 +2309,9 @@ checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
 
 [[package]]
 name = "s2n-codec"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c5d0c1a0b6d0df7d940d18f18e16437fa7ddc9a42534ec945c39859bf32a8c2c"
+checksum = "9081d5e770b55fc259f3945c9e125e638040b138ab7e36ee010ea2f6e107bd6a"
 dependencies = [
  "byteorder",
  "bytes",
@@ -2320,9 +2320,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic"
-version = "1.88.0"
+version = "1.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f1faf6becdc8ab36bc9efa074f2605aed06aa523aa294c49b194b187be6e14ef"
+checksum = "9bb1ffae155b1164d0e6947aa38fc9f48dbbb13b0d9941b6b68ad9573c296ccc"
 dependencies = [
  "bytes",
  "cfg-if",
@@ -2342,9 +2342,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic-core"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86796bee8a5989f7d8be770cc82543310c8330a90fa686f3dbc3875cf038bcc2"
+checksum = "974e7309adf90af9e4d98314d66d940fa1a15b22818a55d67b8abe3959cdbcf3"
 dependencies = [
  "atomic-waker",
  "byteorder",
@@ -2364,9 +2364,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic-crypto"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5cefe8a51a8dcb9fd66c147afb6684283057f42ed150e5dd4864f69e8b85da4a"
+checksum = "eb2615c94ba379e430e3e83ecfb2596f9af112625638ddd50038b5768953ff88"
 dependencies = [
  "aws-lc-rs",
  "cfg-if",
@@ -2390,9 +2390,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic-platform"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4d8fab8fad9e739655cf0c6e1f017086424941deebc80d5eeed45992367e2f56"
+checksum = "9d753e6b9f855d8edc64e6aa47eb30d997e962635688758536999ad2b495095b"
 dependencies = [
  "cfg-if",
  "futures",
@@ -2405,9 +2405,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic-rustls"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fa15ea6a3c4a62f7976c1d078ba6dd0527fd83351230a942b77ca96a642ac410"
+checksum = "a158c4876e8c9501a5b184fe9c3f9da443c8e1656395f6835161f5d1ef0eb950"
 dependencies = [
  "bytes",
  "rustls",
@@ -2419,9 +2419,9 @@ dependencies = [
 
 [[package]]
 name = "s2n-quic-transport"
-version = "0.88.0"
+version = "0.93.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65e6a9b09f0480df4b9f0430a89ab22b6c5630acb18248c92ee7befae5081119"
+checksum = "22886a538584f583990cdd8b729429be47822bed6f87b53073b0120c5b5c8df4"
 dependencies = [
  "bytes",
  "futures-channel",
